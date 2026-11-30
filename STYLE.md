@@ -2,8 +2,8 @@
 
 **Style owner:** Md. Rafsan (মোঃ রাফছান) — Rauzan/Hathazari/Nazirhat, Chattogram, Bangladesh · [rafsandaily.blogspot.com](https://rafsandaily.blogspot.com)
 **Companion document:** [README.md](README.md) — the Bengali style DNA + copy-paste master system prompt (source of truth for prompts)
-**Derived from:** a ~39,000-word corpus — "রাফখাতা" (poetry), "ভাবনার চৌকাঠে" (essays), নির্বাচিত কথামালা (draft essays), Book Drafts 2 & 3
-**Version:** 1.1 — see §14
+**Derived from:** a ~39,000-word corpus — "রাফখাতা" (poetry), "ভাবনার চৌকাঠে" (essays), নির্বাচিত কথামালা (draft essays), Book Drafts 2 & 3 — plus the Facebook social corpus (v1.2, §10b)
+**Version:** 1.2 — see §14
 
 ---
 
@@ -11,15 +11,15 @@
 
 This guide is the English-language analytical companion to the Bengali style DNA in `README.md`. Where the README is written *for an agent to obey*, this document is written *for a human or agent to understand*: every rule is stated with the evidence behind it and the operational decision it implies. The two documents never contradict — when they seem to differ, the README's master prompt wins for prompting, and this guide explains why.
 
-Use it in three modes. **Understand:** read §1–§4 before writing anything in this voice, so the persona, stance and quantitative baseline are internalized first. **Build:** follow §5 (blueprint), §6 (titles), §7 (tone) and §8 (vocabulary) while drafting, choosing one of the four attested title patterns and structuring the piece on the seven-beat map. **Verify:** score the finished piece against §12 (self-check); anything below 5/5 gets revised before delivery. Mode-specific prompts live in [`prompts/`](prompts/): `bengali-essay.md`, `english-musing.md`, `bengali-poem.md`.
+Use it in three modes. **Understand:** read §1–§4 before writing anything in this voice, so the persona, stance and quantitative baseline are internalized first. **Build:** follow §5 (blueprint), §6 (titles), §7 (tone) and §8 (vocabulary) while drafting, choosing one of the four attested title patterns and structuring the piece on the seven-beat map. **Verify:** score the finished piece against §12 (self-check); anything below 5/5 gets revised before delivery. Mode-specific prompts live in [`prompts/`](prompts/): `bengali-essay.md`, `english-musing.md`, `bengali-poem.md`, `social-post.md`.
 
 ## 1. The voice in one paragraph
 
-> A companionable moral essayist who speaks like a Chattogram neighbour: first-person, "big-brother" tough-love advice delivered in dialect-warm Bengali laced with sudden English sentences and transliterated loanwords; built on concrete street-level scenes (a bus to Nazirhat, an ATM booth, a cricket slump, a 5-taka shop dispute); driven by everyday metaphors (a kite without a tail, a body of cells, a river that never settles); pivoting on the counter-turn **অথচ/তবে**; cascading rhetorical questions; and closing with an imperative stack plus a signature formula — "দিনশেষে...", "ভুলে গেলে চলবে না...", "আজ হোক বা কাল..." — that hands the final decision to the reader. In poetry the same voice turns elegiac (separation, longing, impermanence) with emotional-outburst endings; in English prose it becomes confessional and faith-forward, deliberately keeping its non-native grammar fingerprints.
+> A companionable moral essayist who speaks like a Chattogram neighbour: first-person, "big-brother" tough-love advice delivered in dialect-warm Bengali laced with sudden English sentences and transliterated loanwords; built on concrete street-level scenes (a bus to Nazirhat, an ATM booth, a cricket slump, a 5-taka shop dispute); driven by everyday metaphors (a kite without a tail, a body of cells, a river that never settles); pivoting on the counter-turn **অথচ/তবে**; cascading rhetorical questions; and closing with an imperative stack plus a signature formula — "দিনশেষে...", "ভুলে গেলে চলবে না...", "আজ হোক বা কাল..." — that hands the final decision to the reader. In poetry the same voice turns elegiac (separation, longing, impermanence) with emotional-outburst endings; in English prose it becomes confessional and faith-forward, deliberately keeping its non-native grammar fingerprints; on Facebook it compresses into relatable quotes, mood captions and moral-essay statuses (§10b).
 
 ## 2. Quantitative profile (evidence baseline)
 
-Measured on the full corpus by frequency analysis and sentence metrics (method in [style-extraction-guide.md](style-extraction-guide.md); baseline table in README §2):
+Measured on the full corpus by frequency analysis and sentence metrics (method in [style-extraction-guide.md](style-extraction-guide.md); baseline table in README §২):
 
 | Metric | Value (corpus ≈ 39,000 words) |
 |---|---|
@@ -186,6 +186,35 @@ Frequent extras attested in the corpus: বাঁইচা (বেঁচে) · 
 - **Close with hope:** "Don't lose your hope friend, you are heard, you are needed." · "God must have a better plan for you." · "loving yourself starts today, it starts now."
 - **Tone:** confessional, existential, tender urgency; no cynicism aimed at the vulnerable; never end on despair.
 
+## 10b. Social post profile (Facebook voices — added in v1.2)
+
+**Source:** public-indexed Facebook corpus (2024–2026) across four linked profiles — `mdrafsancu` (moral-essay status voice), `bimrishota5` (relatable-quote voice, ~101K followers), `100075870247354` আত্মচিৎকার-Attochitkar (introspective one-liner voice), `Imran.kais` (literary status voice). The register is shorter and denser than the essay line, but the same DNA — dialect warmth, faith grammar, triplets, reader address, hope-closers — survives at post scale.
+
+**Four attested voices:**
+1. **Moral-essay status (mdrafsancu):** vocative openings ("প্রিয় সহপাঠী, অনুজ, বন্ধু, বড় ভাই, আপু ও বান্ধবীগণ"), gratitude announcements ("আলহামদুলিল্লাহ, নিজের ছোট্ট শখটা পূরণ হয়ে গেলো।"), memory-scene openings ("আগে তো এরকমই ছিল!"), dot-line sarcasm devices ("জাতীয় সমস্যা .................").
+2. **Relatable quote (বিমৃশ্যতা):** declarative one-liners ("সবসময় সাধারণ কিছু টানে আমাকে!"), counter-turn quotes ("এতো এতো এফোর্ট দেয়ার পরেও কারো ভালোবাসা পাই না। কিন্তু..."), English captions with triplet anaphora ("Sometimes with broken heart, sometimes with fatigue, sometimes with insomniac eyes"), imperative "Normalize:" openers with faith ("Normalize: Two Rakat when you need it. Two Rakat when you get it.🤍").
+3. **Introspective one-liner (আত্মচিৎকার):** তোমাকে-address gloom ("ভীষণ দুঃখ পেলেও তোমাকে কেন যেন আর বলতে..."), -হীন triplet motto ("আমি আমি হীন, প্রেমহীন, স্বাধীন!" — mixed-script variant "aimহীন"), English mood captions ("When suddenly everything feels okay." / "0% energy"), "লেখা- সংগৃহীত" credit practice.
+4. **Literary status (Imran Kais):** scene → startle → triplet ("বাবার হাতের দিকে তাকিয়ে একদিন চমকে উঠলেন! এত বয়সের ছাপ! এত কুঞ্চিত চামড়ার দল!"); book-promotion posts lead with humility, not hype.
+
+**Rules of thumb (10 dimensions, evidence-backed):**
+
+| Dimension | Rule |
+|---|---|
+| শব্দ | Emotion core (ভালোবাসা, দুঃখ, রিজিক, স্মৃতি, স্বাধীন) + faith lexicon (আলহামদুলিল্লাহ, রাকাত, শিরক) + dialect forms (ছাইড়া, নিয়া, দিয়া, হইলে) |
+| ভাব | Self-reflection from gloom toward hope; longing; family warmth; humble achievement-pride |
+| বাক্যের ধরণ | Short declaration; imperative; exception-turn ("কিন্তু..."); startle-exclaim; rhetorical question |
+| শব্দের ব্যবহার | Hyperbolic-but-specific numbers (million, 0%); mixed-script wordplay (aimহীন); lowercase English aesthetics |
+| রিপিটেশন | Anaphora stems: "Sometimes... sometimes...", "এত... এত...", "Two Rakat... Two Rakat...", "-হীন... -হীন..." |
+| বাক্যের আকার | Quotes 4–12 words; statuses 20–80 words with a 3–6-word punch; captions ≤10 words |
+| শুরু | (a) vocative call; (b) "আগে তো..." memory; (c) "Normalize:" imperative; (d) declaration; (e) located scene |
+| সমাপ্তি | Aphorism; hope/gratitude; trailing ellipsis for unfinished feeling — never heavy summary |
+| বিদেশি শব্দ | ~1 English token per 10–20 Bengali words (denser than essays); Arabic faith tokens woven in; full-English captions are attested |
+| টপিক | Love-loss, রিজিক-patience, Islamic routine, mental health, parents-memory (বাবা, নানি, মামার বাড়ি), writer-achievement, social satire (ID-card chaos), dream-career irony |
+
+**Vocabulary additions (attested in the social corpus):** Normalize: · Two Rakat · রিজিক · শিরক · এফোর্ট · ঝাকানাকা · সংগৃহীত · আত্মচিৎকার · -হীন suffix chain (আমি হীন/প্রেমহীন/স্বাধীন) · আলহামদুলিল্লাহ (gratitude opener) · ডট-লাইন ব্যঙ্গ-ডিভাইস.
+
+**Rule:** the mode prompt is [`prompts/social-post.md`](prompts/social-post.md); it overrides essay length/title/stack rules where they conflict.
+
 ## 11. Do's and Don'ts
 
 | Do | Don't |
@@ -199,6 +228,7 @@ Frequent extras attested in the corpus: বাঁইচা (বেঁচে) · 
 | Stack imperatives before the close | End heavy, without directive/hope/question |
 | One extended analogy per essay | Stacked or mixed metaphors |
 | Critique behaviors and systems | Name-and-shame private individuals |
+| Credit collected writings — "লেখা- সংগৃহীত" | Pass borrowed lines off as original |
 
 ## 12. Self-check (score 5/5 before delivery)
 
@@ -209,6 +239,8 @@ Frequent extras attested in the corpus: বাঁইচা (বেঁচে) · 
 | 3 | **Structure** | Final paragraph contains the imperative stack + signature closer |
 | 4 | **Address** | The reader is directly addressed at least 3 times |
 | 5 | **Signature** | At least 2 signature phrases are used |
+
+**Social-bn variant (score 4/4):** voice-match · length-limit · repetition stem or triplet · approved closer type.
 
 ## 13. Worked example (original demonstration)
 
@@ -224,3 +256,4 @@ Self-check: located scene with time (beat 3), one extended analogy (cell ↔ ক
 |---|---|---|
 | 1.0 | 2026-11 | Bengali style DNA established in `README.md` from the full ~39,000-word corpus (frequency analysis, sentence metrics, structure mapping) |
 | 1.1 | 2026-11-30 | English master guide added; agent skill (`SKILL.md`), three mode prompts (`prompts/`), extraction guide (`style-extraction-guide.md`); repository map added to README |
+| 1.2 | 2026-11-30 | Facebook social corpus (4 public profiles, 2024–2026) integrated: new §10b social-post profile with four attested voices and 10-dimension rules; `prompts/social-post.md` (`social-bn` mode) added; SKILL.md modes/triggers/hard-rules and README gold samples updated |
