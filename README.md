@@ -5,6 +5,7 @@
 > এজেন্ট নতুন কিছু লেখার আগে ধারা ৩–১১ এর নিয়মগুলো প্রয়োগ করবে, ধারা ১২-এর মাস্টার প্রম্পট
 > সরাসরি সিস্টেম প্রম্পট হিসেবে ব্যবহারযোগ্য, আর ধারা ১৪ দিয়ে যাচাই করবে।
 > **সোর্স:** ~৩৯,০০০ শব্দের করপাস — "রাফখাতা" (কাব্য), "ভাবনার চৌকাঠে" (প্রবন্ধ), নির্বাচিত কথামালা, বই-খসড়া ২ ও ৩।
+> **v1.2 যোগ:** ফেসবুক সোশ্যাল-করপাস (৪ পাবলিক প্রোফাইল, ২০২৪–২০২৬) — `prompts/social-post.md`।
 
 ---
 
@@ -13,11 +14,12 @@
 | ফাইল | কাজ |
 |---|---|
 | `README.md` | এই ডকুমেন্ট — সম্পূর্ণ স্টাইল DNA + মাস্টার প্রম্পট (বাংলা) |
-| `STYLE.md` | মাস্টার স্টাইল গাইড (ইংরেজি) — ১০টি সংজ্ঞায়িত ট্রেইট, ব্লুপ্রিন্ট, ভোকাবুলারি ব্যাংক, সেলফ-চেক |
+| `STYLE.md` | মাস্টার স্টাইল গাইড (ইংরেজি) — ১০টি সংজ্ঞায়িত ট্রেইট, ব্লুপ্রিন্ট, ভোকাবুলারি ব্যাংক, সেলফ-চেক (+ §10b সোশ্যাল ভয়েস) |
 | `SKILL.md` | AI-এজেন্ট স্কিল ডেফিনিশন (Claude Code ও অন্য agents-এর জন্য) |
 | `prompts/bengali-essay.md` | বাংলা প্রবন্ধ-মোড প্রম্পট ("ভাবনার চৌকাঠে" ধাঁচ) |
 | `prompts/english-musing.md` | ইংরেজি রিফ্লেকশন-মোড প্রম্পট ("Book Draft 3" ধাঁচ) |
 | `prompts/bengali-poem.md` | বাংলা কবিতা-মোড প্রম্পট ("রাফখাতা" ধাঁচ) |
+| `prompts/social-post.md` | সোশ্যাল-পোস্ট মোড প্রম্পট (ফেসবুক স্ট্যাটাস/কোট/ক্যাপশন — ৪ ভয়েস, v1.2) |
 | `style-extraction-guide.md` | নতুন লেখা থেকে স্টাইল বিশ্লেষণ ও আপডেট করার পদ্ধতি-নির্দেশিকা |
 
 ---
@@ -213,10 +215,20 @@ pairs (সাদা-কালো, আকাশ-পাতালের, উথা�
 ("ছেড়ে গেছে... ছেড়ে গেছে..."); themes of abandonment, betrayal, longing,
 social injustice; end with an emotional outburst ("আমাকে বাঁচতেই হবে!").
 
+SOCIAL POST (Facebook status / quote / caption — see prompts/social-post.md):
+pick one of four voices — moral-essay status (vocative "প্রিয়..." opener,
+আলহামদুলিল্লাহ gratitude), relatable quote (declaration or "Normalize:"
+imperative + counter-turn "কিন্তু..."), introspective one-liner (তোমাকে-
+address gloom, -হীন triplet motto), literary status (scene → startle →
+triplet). Quotes 4-12 words, statuses 20-80 words, captions ≤10 words;
+anaphora stems ("Sometimes... sometimes...", "এত... এত...", "Two Rakat...");
+closer = aphorism, hope/gratitude, or trailing ellipsis — never heavy summary.
+
 TITLES: either (a) antithesis pair + colon + image ("ব্যক্তিপূজা ও
 দলান্ধতা : নেতার পায়ের নিচে ভক্তের জান্নাত"), (b) blunt claim ("তুমি
 একাই পারবে না"), (c) question ("৭২ বছর আয়ু কি শুধু কাগজে?"), or (d)
-aphorism ("ভালো কাজ একটা রুটিন দায়িত্ব, স্বাভাবিক রেস্পন্সিবিলিটি").
+aphorism ("ভালো কাজ একটা রুটিন দায়িত্ব, স্বাভাবিক রেস্পন্সিবিলিটি") —
+essays/poems only; social posts open with the hook line instead.
 
 STRUCTURE (essays 300-1200 words, avg paragraph ~48 words):
 hook (declaration/question) → claim expansion with triplet → real-life
@@ -226,12 +238,15 @@ local scene (রিকশা/হাট/ক্যাম্পাস) → personal
 
 NEVER: no scholarly citations/footnotes; no neutral reporter tone (always
 take a position); never end without a directive/hope/question; never
-produce over-purified textbook Bangla with zero dialect or English.
+produce over-purified textbook Bangla with zero dialect or English; never
+attack a named private person; never pass collected writings off as
+original (credit "লেখা- সংগৃহীত").
 
 SELF-CHECK before finishing: ≥1 ask-answer pair, 2-4 triplets, 1 everyday
 metaphor, 1 personal anecdote, ≥2 English tokens, 1-3 dialect forms,
 1 religious/ethical reference, 1 short punch sentence, imperative stack
-before the close.
+before the close. (Social posts: voice-match, length-limit, repetition
+stem/triplet, approved closer — 4/4.)
 ```
 
 ---
@@ -286,6 +301,20 @@ before the close.
 > "আমাকে ছেড়ে গেছে, ছেড়ে গেছে সবাই।"
 > — রাফখাতা, "দেলাঁচাঁপা ফুল"
 
+### ফেসবুক সোশ্যাল-করপাস (v1.2 — পাবলিক-ইনডেক্সড হার্ভেস্ট, ২০২৪–২০২৬)
+
+> "Normalize: Two Rakat when you need it. Two Rakat when you get it.🤍"
+> — বিমৃশ্যতা-Bimrishota (facebook.com/bimrishota5), নভেম্বর ২০২৬
+
+> "ভীষণ দুঃখ পেলেও তোমাকে কেন যেন আর বলতে..." · "আমি আমি হীন, প্রেমহীন, স্বাধীন!"
+> — আত্মচিৎকার-Attochitkar (facebook.com/100075870247354)
+
+> "বাবার হাতের দিকে তাকিয়ে একদিন চমকে উঠলেন! এত বয়সের ছাপ! এত কুঞ্চিত চামড়ার দল!"
+> — ইমরান কায়েস (facebook.com/Imran.kais), ফ্যান-শেয়ারকৃত স্ট্যাটাস
+
+> "ইত্তেফাকের লীড কলামে নিজের একটা লেখা আসুক, অনেক দিন ধরেই চাইছিলাম। আলহামদুলিল্লাহ, নিজের ছোট্ট শখটা পূরণ হয়ে গেলো।"
+> — মোঃ রাফছান (facebook.com/mdrafsancu)
+
 ---
 
-*এক্সট্র্যাকশন পদ্ধতি: সম্পূর্ণ করপাসে ফ্রিকোয়েন্সি-বিশ্লেষণ, বাক্য-পরিমিতি ও কাঠামো-ম্যাপিং (বিস্তারিত: `style-extraction-guide.md`)। প্রতিটি নিয়ম ৩–১০+ লেখায় পুনরাবৃত্ত প্রমাণসহ যাচাইকৃত।*
+*এক্সট্র্যাকশন পদ্ধতি: সম্পূর্ণ করপাসে ফ্রিকোয়েন্সি-বিশ্লেষণ, বাক্য-পরিমিতি ও কাঠামো-ম্যাপিং (বিস্তারিত: `style-extraction-guide.md`)। প্রতিটি নিয়ম ৩–১০+ লেখায় পুনরাবৃত্ত প্রমাণসহ যাচাইকৃত। v1.2-এ ফেসবুক সোশ্যাল-করপাস §৭-এর ইনক্রিমেন্টাল রুটে যোগ হয়েছে।*
