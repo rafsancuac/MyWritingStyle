@@ -17,19 +17,19 @@ Split the corpus into three parallel units: (a) **works** (essays, poems, musing
 
 ## 3. Frequency analysis
 
-Count and compare against the v1.0 baseline (README §২):
+Count and compare against the v2.0 baseline (README §২):
 
-- **Signature tokens:** ভীষণ · দিনশেষে · একটু একটু করে · তথাকথিত · ভুলে গেলে চলবে না · কারণে-অকারণে · আজ হোক বা কাল · এই সিদ্ধান্ত একান্তই আপনার
+- **Signature tokens:** ভীষণ · দিনশেষে · একটু একটু করে · তথাকথিত · ভুলে গেলে চলবে না · কারণে-অকারণে · আজ হোক বা কাল · এই সিদ্ধান্ত একান্তই আপনার · ম্যাটার করে · সত্যি বলতে · আদতে · দিনের পর দিন
 - **Dialect markers:** কইরা · হইলো/হইব/হইছে · রাইখেন/রাইখো/রাইখা · মানুষেরে/আমারে/তোমারে · দিবা/খাইবা · মিল্লা · আইসা · ফালাইয়া · জাইনা · বেনা · বাঁইচা · নাই · যায়গা · গইডা · ধইরা · উইঠা · ফেইলা
-- **Address forms:** আপনি/আপনারা vs তুমি/তোমারে vs ভাই/বন্ধু vocatives
+- **Address forms:** আপনি/আপনারা vs তুমি/তোমারে vs ভাই/বন্ধু vocatives; আমরা vs আমি for narrator position
 - **Faith lexicon:** আল্লাহ · খোদা · সৃষ্টা · ঈমান · হালাল-হারাম · আখিরাত · শোকর · করুণা
-- **English tokens:** count three layers separately — quoted English sentences, Bengali-transliterated English, single loanwords — and compute tokens per 20–25 Bengali words.
+- **English tokens:** count three layers separately — Bengali-script loanwords in running text (the main device), full English/transliterated passages, and single Latin-script words (baseline: 0 inside Bengali sentences). Compute Latin tokens per Bengali word (v2 baseline: 1 per 44.7 — NOT 1 per 20–25; v1 double-counted the all-English draft) and loanwords per 350 words.
 
 Report per-work and corpus-level rates. A marker that grows or collapses by more than ~30% is a genuine evolution signal, not noise — investigate the works driving the change before touching any rule.
 
 ## 4. Sentence metrics
 
-Compute: mean/median sentence length; share of punch sentences (≤6 words) and long complex sentences (≥25 words); questions per 100 sentences; exclamation marks per sentence; paragraph word-count distribution (baseline mean ≈ 48 words). Compare with the v1.0 baseline (mean 17, median 15, punches ≈5%, long ≈14%, 5.4 questions/100 sentences, 1 "!" per ~14 sentences). Shifts here update the rules of thumb in `STYLE.md` §2 and §8.
+Compute: mean/median sentence length; share of punch sentences (≤6 words) and long complex sentences (≥25 words); questions per 100 sentences; exclamation marks per sentence; paragraph word-count distribution. Compare with the v2.0 baseline (mean 15.8, median 15, punches ≈7.5% observed share with NO length-alternation rule, long ≈11.8%, 4.6 questions/100 sentences in essays and 6.3 in English, 1 "!" per ~16 sentences, paragraph mean ≈49.6 words). Shifts here update the rules of thumb in `STYLE.md` §2 and §8.
 
 ## 5. Structure mapping
 
@@ -37,8 +37,8 @@ For every essay, tag the seven beats (hook → claim expansion → scene → per
 
 - **Opening type:** declaration/question hook vs located scene (place+person+number).
 - **Pivot word and position:** অথচ vs তবে; percent of the way through the piece.
-- **Closer inventory:** which signature formula closed the piece; whether the final sentence is directive, challenge-question, or hope.
-- **Title pattern:** antithesis+colon+image / blunt claim / question / aphorism.
+- **Closer inventory:** which signature formula closed the piece; whether the final sentence is directive, hope, hand-back, or values line (v2 baseline: 0/43 essays end in a question; the imperative stack is a published-column variant — 2026 blog column confirms, drafts 2/43).
+- **Title pattern:** antithesis+colon+image / blunt claim / question / aphorism (drafts title with ';', the ':' variant was introduced by the book editor).
 - **Analogy count:** 0, 1, or 2+ extended analogies (baseline: exactly 1).
 
 New recurring variants (appearing in 3+ works) become new rules; anything else stays noise.

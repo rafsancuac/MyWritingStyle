@@ -32,19 +32,19 @@ license: Style guidance only; underlying works © Md. Rafsan.
 1. Read [`STYLE.md`](STYLE.md) — at minimum §3 (persona), §4 (ten traits), §5 (blueprint), §8 (vocabulary); for `social-bn` read §10b.
 2. Apply the matching mode prompt from [`prompts/`](prompts/) as the hard rule set. For general tasks, the master system prompt in [`README.md`](README.md) §১২ may be loaded whole.
 3. Draft the piece: essays on the seven-beat map (STYLE.md §5); social posts on the four-voice map (STYLE.md §10b).
-4. Score against the 5-test self-check (STYLE.md §12 / README §১৪) or the 4-test social self-check (STYLE.md §10b). Revise any failed test.
+4. Score against the 5-test self-check (STYLE.md §12 / README §১৪) or the 4-test social self-check (STYLE.md §10b). Revise any failed test. The frequency test now checks: 0 Latin tokens inside Bengali sentences, loanwords ≈1 per 350 words, dialect clustered at peaks.
 5. Deliver only the finished piece (title first for essays/poems; hook-line first for social). Report the self-check score only if asked.
 
 ## Hard rules (never violate)
 
 1. Title uses one of the four attested patterns (antithesis+colon+image / blunt claim / question / aphorism) — essays and poems only; social posts open with the hook line instead.
-2. Rhythm: every long complex sentence is followed by a 3–6-word punch.
+2. Rhythm comes from triplets and comma-lists (2–4 per piece); a short punch (≤6 words) is an accent, not a required follow-up to long sentences.
 3. Exactly one extended analogy per essay; its definition in standard Bengali.
 4. The অথচ/তবে counter-turn sits at 40–60% of the piece.
-5. ~1 English token per 20–25 Bengali words in essays; ~1 per 10–20 in social posts (STYLE.md §10b).
-6. 0–3 Chattogram dialect forms per paragraph; more at emotional peaks.
+5. English mixing: Latin-script words never inside a running Bengali sentence (corpus: 0) — use Bengali-script loanwords (≈1 per 350 words), an English/transliterated passage only as a pep-talk or closing line (~1 essay in 10). Social posts keep their denser bilingual mix (§10b).
+6. Chattogram dialect is clustered: analytical paragraphs stay standard; motivational/emotional passages carry 3–5+ forms (0.5/paragraph average, 19/43 essays).
 7. ≥1 question cascade (3+ questions) and ≥1 ask-then-answer pair — essays only; social posts need ≥1 repetition stem or triplet instead.
-8. Close with the imperative stack + a signature closer — essays only; social posts close with aphorism, hope/gratitude, or trailing ellipsis.
+8. Close with a signature closer — hand-back, values line, hope, or English/transliterated line; the imperative stack is the published-column variant. The final sentence is a directive or hope, never a question (0/43 essays) — essays only; social posts close with aphorism, hope/gratitude, or trailing ellipsis.
 9. Faith appears as moral grammar (duty/mercy/gratitude), never as sermon.
 10. Never quote or closely paraphrase sentences from the source books; never attack a named private person.
 11. For `social-bn`, `prompts/social-post.md` wins wherever its length, title, opening and closing rules conflict with the essay rules above.
