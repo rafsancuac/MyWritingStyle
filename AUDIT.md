@@ -77,6 +77,8 @@ between draft and book. The book **did** change titles (draft `;` → book ` : `
 
 ## 5. Downstream files that still carry v1 numbers (not edited — another agent is working there)
 
+> ✅ **Reconciled 2026-11-30:** every item below has been fixed in the v1.3 pass — `STYLE.md` v1.3, `SKILL.md`, `prompts/bengali-essay.md`, `prompts/english-musing.md`, `prompts/bengali-poem.md`, `style-extraction-guide.md`. The list is kept for history. The Facebook social branch (§10b) keeps its own measured figures (not re-derived from this corpus), and the 2026 drift set was measured into `data/metrics.json` → `blog_2026` (0 Latin tokens, Bengali digits only, clustered-no-dialect analytical body, imperative stack in the column close — confirming the v2 scoping).
+
 Keyword scan of the main branch (commit `65e6646`):
 
 | File | Stale / conflicting items found |
@@ -102,8 +104,8 @@ no Facebook data was available to this audit, so its figures cannot be verified 
 
 ## 7. Next steps
 
-1. Reconcile §5 files with README v2 (one pass, one author, to avoid conflicts).
-2. Add 2026 writing (Facebook posts via "Download your information", blog) to test **drift** and the social-post mode; re-run `tools/measure_style.py`.
+1. ~~Reconcile §5 files with README v2 (one pass, one author, to avoid conflicts).~~ → **done 2026-11-30 (v1.3 reconciliation).**
+2. ~~Add 2026 writing (Facebook posts via "Download your information", blog) to test **drift** and the social-post mode; re-run `tools/measure_style.py`.~~ → **first drift test done 2026-11-30:** a full 2026 published blog column measured (`data/metrics.json` → `blog_2026`); deeper Facebook pull still needs the author's "Download your information" export.
 3. Measure the [E] items automatically (triplet detection, question→answer adjacency).
 4. Run the blind test: generate 3 new essays from the prompt, mix with 3 real unseen ones, have a reader pick.
 
